@@ -1,6 +1,6 @@
 ### Hi, I'm Nicholas 👋
 
-Cognitive Science student at **TU Darmstadt** (B.Sc.), with a study-abroad semester in South Korea.
+Cognitive Science student at **TU Darmstadt** (B.Sc.), with a study-abroad semester in South Korea (Hanyang University).
 I work where people and machines meet: **human–computer interaction, spatial navigation, reinforcement learning, and human–autonomy teaming**.
 
 #### Selected projects
