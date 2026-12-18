@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Nicholas 👋
 
-<!--
-**nicholaschristopherwhite-prog/nicholaschristopherwhite-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cognitive Science student at **TU Darmstadt** (B.Sc.), with a study-abroad semester in South Korea.
+I work where people and machines meet: **human–computer interaction, spatial navigation, reinforcement learning, and human–autonomy teaming**.
 
-Here are some ideas to get you started:
+#### Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **VR Spatial Navigation Experiment** — Unity/C# VR city environment for a navigation study (Experimentalpraktikum, TU Darmstadt): participant movement, gaze and map-use logging to CSV, randomized spawn points and trial logic.
+- **[EuroFusion-AI](https://github.com/theogrsjn/EuroFusion-AI)**: classifies 3D movement trajectories (circle, diagonal, horizontal, vertical) from 42 handcrafted geometric and kinematic features with a tuned Random Forest (team project, Machine Learning course, Korea).
+- **[TPSE Documentation Hub](https://github.com/MrMOrak/TPSE-WS26-Webapp)**: searchable, role-based documentation web app for a TU Darmstadt research group, built in a five-person team (Teamprojekt Softwareentwicklung, WiSe 26/27).
+
+#### Tools
+Python (NumPy, pandas, scikit-learn, PyTorch) · C# / Unity (XR Interaction Toolkit) · Git
+
+#### Contact
+📫 nicholas.white@stud.tu-darmstadt.de
